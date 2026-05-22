@@ -155,9 +155,9 @@ _DBLP_HEADERS = {
 }
 
 
-def _parse_dblp_html(html: str) -> list[dict]:
+def _parse_dblp_html(html_text: str) -> list[dict]:
     """DBLP TOC HTML에서 inproceedings 논문 목록을 추출합니다."""
-    entries = re.split(r'(?=<li class="entry inproceedings")', html)
+    entries = re.split(r'(?=<li class="entry inproceedings")', html_text)
     papers = []
     for entry in entries:
         if 'class="entry inproceedings"' not in entry:
