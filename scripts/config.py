@@ -66,8 +66,30 @@ CONFERENCES = {
 # 논문 제목에서 찾을 키워드 (소문자, 부분 일치)
 # 예) LLM 추적: ['llm', 'large language model', 'foundation model']
 # 예) GNN 추적: ['graph neural network', 'graph convolutional']
-KEYWORDS = ['recommendation', 'recommender', 'recommend']
+# KEYWORDS = ['recommendation', 'recommender', 'recommend']
 
 # README 제목·요약에 사용할 짧은 토픽 레이블
 # 예) 'LLM', 'Graph Neural Network', 'Multimodal'
-TOPIC_LABEL = 'Recommendation'
+# TOPIC_LABEL = 'Recommendation'
+
+# 논문 제목에서 찾을 키워드 (소문자, 부분 일치)
+KEYWORDS = [
+    'vision-grounded',
+    'speech repair',
+    'vision-language-action',
+    'vla',
+    'openvla',
+    'embodied ai',
+    'multimodal',
+    'cross-modal',
+    'robot',
+    'robotics',
+    'instruction repair',
+    'speech-conditioned',
+    'audio-visual',
+    'scene graph',
+    'grounding'
+]
+
+# README 제목·요약에 사용할 짧은 토픽 레이블
+TOPIC_LABEL = 'Vision-Language-Action'
